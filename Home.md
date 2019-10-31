@@ -1,0 +1,3 @@
+# **AIM**
+The aim of this project is to develop a prototype drowsiness detection system. The focus is to place on designing a system that accurately monitors the open or closed state of the driver’s eyes in real-time.
+By monitoring the eyes, it is believed that the symptoms of driver fatigue can be detected early enough to avoid a car accident. Detection of fatigue involves the observation of eye movements and blink patterns in a sequence of images of a face.
